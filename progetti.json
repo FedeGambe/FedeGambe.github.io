@@ -25,6 +25,11 @@
         "formato": "Pagina + app"
     },
     {
+        "repo": "avanzo",
+        "tipo": "strumento",
+        "formato": "Pagina"
+    },
+    {
         "repo": "Target_Maturity_ETF_Planner",
         "tipo": "analisi",
         "formato": "Pagina"
